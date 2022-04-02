@@ -1,0 +1,1 @@
+ăn không ngồi rồi, ăn rồi nằm ngủ, lười làm bài vkl :)))
