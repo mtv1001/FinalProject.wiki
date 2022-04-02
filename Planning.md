@@ -1,0 +1,1 @@
+abc dắt dê đi ỉa, dê không ỉa dắt dê dề chuồng, dê buồn buồn dắt dê ra chợ, dê gặp dợ dê cười haha
