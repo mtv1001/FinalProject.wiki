@@ -1,1 +1,0 @@
-# Design System’s Architecture
