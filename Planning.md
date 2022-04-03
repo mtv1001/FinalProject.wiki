@@ -14,4 +14,4 @@
 * We often work directly with each other, the issue on GitHub will not be up to date
 ## Assign tasks to team members.
 * Hau and Trung create a server. Trung creates and updates the User, Hau creates and updates the Post
-* Luan will be the main coder of the client 
+* Luan will be the creates coder of the client 
