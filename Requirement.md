@@ -8,6 +8,7 @@ Project using managed courses and learning materials. The website has a lot of f
 * About
 
 ![image](https://user-images.githubusercontent.com/71858427/161411295-7b6867e0-9c56-4278-818d-606eccd959c3.png)
+![image](https://user-images.githubusercontent.com/68813160/161413102-b43cda42-c45b-4536-9aa5-37aafe216a57.png)
 
 
 
