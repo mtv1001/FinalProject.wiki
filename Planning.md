@@ -11,7 +11,7 @@
 ![image](https://user-images.githubusercontent.com/71858427/161411790-74d279b7-3f5d-4506-8765-f871e2e64cd3.png)
 ![image](https://user-images.githubusercontent.com/71858427/161411799-68bcea67-5d92-43a7-b5cc-a7f6c0053c38.png)
 ## Create tasks (Issues) in Github/Gitlab with the necessary information:
-_ We often work directly with each other, the issue on GitHub will not be up to date
+* We often work directly with each other, the issue on GitHub will not be up to date
 ## Assign tasks to team members.
 * Hau and Trung create a server. Trung creates and updates the User, Hau creates and updates the Post
 * Luan will be the main coder of the client 
